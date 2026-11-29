@@ -93,6 +93,7 @@
 
 - [pashabaranov/Wildberries_Dashboard](https://github.com/pashabaranov/Wildberries_Dashboard) — дашборд по данным WB.
 - [victorprogrammist/scrape_marketplaces](https://github.com/victorprogrammist/scrape_marketplaces) — MIT. Клиент к стороннему парсеру Ozon.
+- [flassfess-dot/yml-catalog-diff](https://github.com/flassfess-dot/yml-catalog-diff) — JavaScript, лицензия не указана, ⭐0. Сопоставляет две выгрузки YML по ID товара и сохраняет изменения цен, наличия и состава в CSV.
 
 ---
 

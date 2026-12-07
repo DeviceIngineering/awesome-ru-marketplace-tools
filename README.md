@@ -85,6 +85,7 @@
 
 - [DeviceIngineering/ozon-wildberries-repricer](https://github.com/DeviceIngineering/ozon-wildberries-repricer) — Node.js + React, MIT. Ozon, Wildberries и Яндекс.Маркет: удержание эталонной цены, безубыточность по реальным тарифам каждой площадки (три разные модели), автовывод из акций, байесовский подбор цены экспериментом, кокпит решений, HTTP-API для LLM-агентов. Запускается на демо-данных без подключения магазина.
 - [abrenmarie/ozon-marketplace-agent](https://github.com/abrenmarie/ozon-marketplace-agent) — Python, лицензии нет, ⭐2. Юнит-экономика по SKU и margin guard для Ozon. Компактный, читается за вечер.
+- [axiom-stat/avito-margin-sniper-cli](https://github.com/axiom-stat/avito-margin-sniper-cli) — Python, MIT, ⭐2. CLI и веб-инструмент на чистом stdlib без парсинга витрин для расчета чистой маржи, ROI, налогов (НПД/УСН) и потолка цены выкупа на Авито, Ozon, Wildberries и Яндекс.Маркете.
 - [execut/ozon-promotions](https://github.com/execut/ozon-promotions) — Go, лицензии нет. Ротация товаров в «Эластичном бустинге» — единственный найденный проект, посвящённый акциям Ozon.
 
 ---

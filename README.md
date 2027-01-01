@@ -93,6 +93,8 @@
 
 - [pashabaranov/Wildberries_Dashboard](https://github.com/pashabaranov/Wildberries_Dashboard) — дашборд по данным WB.
 - [victorprogrammist/scrape_marketplaces](https://github.com/victorprogrammist/scrape_marketplaces) — MIT. Клиент к стороннему парсеру Ozon.
+- [mpdata-dev/wb-ozon-seller-analyst](https://github.com/mpdata-dev/wb-ozon-seller-analyst) — Python, MIT. Плагин для Claude Code находит в кабинете товар, на котором вы потеряли заказы, и говорит, что проверить первым.
+- [mpdata-dev/ozon-wildberries-ai-employees](https://github.com/mpdata-dev/ozon-wildberries-ai-employees) — Python, MIT. Утренний аналитик каждый день в 9:00 пишет в Telegram, на каком товаре вы теряете заказы и возможную причину.
 
 ---
 

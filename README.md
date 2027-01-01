@@ -94,6 +94,7 @@
 - [pashabaranov/Wildberries_Dashboard](https://github.com/pashabaranov/Wildberries_Dashboard) — дашборд по данным WB.
 - [victorprogrammist/scrape_marketplaces](https://github.com/victorprogrammist/scrape_marketplaces) — MIT. Клиент к стороннему парсеру Ozon.
 
+- [Jicklerk/wildberries-report-parser](https://github.com/Jicklerk/wildberries-report-parser) — Python, MIT, ⭐0. Сверяет детализацию еженедельного отчёта Wildberries в XLSX или CSV с итогом из кабинета и группирует операции по артикулам.
 ---
 
 ## Коммерческие сервисы

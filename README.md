@@ -93,6 +93,7 @@
 
 - [pashabaranov/Wildberries_Dashboard](https://github.com/pashabaranov/Wildberries_Dashboard) — дашборд по данным WB.
 - [victorprogrammist/scrape_marketplaces](https://github.com/victorprogrammist/scrape_marketplaces) — MIT. Клиент к стороннему парсеру Ozon.
+- [Jicklerk/ozon-report-parser](https://github.com/Jicklerk/ozon-report-parser) — Python, MIT, ⭐0. Локально проверяет итог отчёта по начислениям Ozon в XLSX или CSV и выгружает операции в JSON или CSV.
 
 ---
 
